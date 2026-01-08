@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f3ee;
+    color: #333;
+}
+
+header {
+    background-color: #f2c9a7;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 1rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px 30px 15px;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    font-size: 1.3rem;
+}
+
+article {
+    border: 1px solid #eee;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #faf5f0;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.85rem;
+    padding: 10px;
+    background-color: #f2c9a7;
+    margin-top: 10px;
+}article img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+    display: block;
+    margin: 10px 0;
+}table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2c9a7;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #faf5f0;
+}.encuesta {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.encuesta button {
+    background-color: #f2c9a7;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.encuesta button:hover {
+    background-color: #e0b08f;
+}

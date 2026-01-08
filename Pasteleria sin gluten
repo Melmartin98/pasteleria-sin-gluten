@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pastelería Sin Gluten</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pastelería Sin Gluten</h1>
+        <p>Postres caseros para todos</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Bienvenidos</h2>
+            <p>
+                En nuestra pastelería sin gluten preparamos dulces sencillos, hechos a mano,
+                pensados para personas con intolerancia al gluten o que simplemente quieren
+                cuidar lo que comen.
+            </p>
+        </section>
+
+        <section id="productos">
+            <h2>Algunos de nuestros productos</h2>
+
+            <article class="producto">
+                <h3>Bizcocho de naranja</h3>
+                <p>Bizcocho esponjoso con zumo de naranja natural, sin gluten y sin lactosa.</p>
+            </article>
+
+            <article class="producto">
+                <h3>Magdalenas de chocolate</h3>
+                <p>Magdalenas caseras con cacao puro, ideales para desayunos y meriendas.</p>
+            </article>
+
+            <article class="producto">
+                <h3>Tarta de manzana</h3>
+                <p>Tarta clásica de manzana con base sin gluten y azúcar moreno.</p>
+            </article>
+        </section>
+
+        <section id="sobre-nosotros">
+            <h2>Sobre nosotros</h2>
+            <p>
+                Empezamos esta pastelería porque en nuestra familia hay personas celíacas
+                y nos costaba encontrar postres ricos y seguros. Por eso, en nuestro obrador
+                sólo usamos ingredientes certificados sin gluten.
+            </p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Si quieres hacer un pedido o preguntar algo, puedes escribirnos:</p>
+            <ul>
+                <li>Email: info@pasteleriasingluten.es</li>
+                <li>Teléfono: 600 123 456</li>
+                <li>Dirección: Calle Dulce, 10, 28000 Madrid</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Pastelería Sin Gluten. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
